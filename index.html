@@ -29,11 +29,18 @@
   <p>This Privacy Policy explains how the Gem Triad mobile game ("the App", "we", "us") handles information when you use it. By using the App, you agree to the practices described below.</p>
 
   <h2>1. Information we collect</h2>
-  <p>We do <strong>not</strong> ask you to create an account, and we do not collect your name, email address, phone number, photos, contacts or precise location.</p>
-  <p>However, the App uses third-party services that may automatically collect certain information from your device:</p>
+  <p>We do <strong>not</strong> ask you to create an account, and we do not collect your real name, email address, phone number, photos, contacts or precise location.</p>
+
+  <p><strong>Information you provide (Challenge a Friend mode):</strong> If you choose to use the "Challenge a Friend" feature, we collect:</p>
+  <ul>
+    <li><strong>Display name:</strong> a nickname of up to 12 characters that you enter. It is shown to the friends you challenge. Please do not use your real full name or any sensitive information as your display name. This is optional — you only need it to play challenges.</li>
+    <li><strong>Challenge data:</strong> your challenge scores, match codes, match status and timestamps.</li>
+  </ul>
+
+  <p><strong>Information collected automatically:</strong> The App and the third-party services it uses may automatically collect certain information from your device:</p>
   <ul>
     <li><strong>Device information:</strong> device model, operating system version, language, and general device settings.</li>
-    <li><strong>Identifiers:</strong> the Android Advertising ID, Firebase installation ID, and similar identifiers.</li>
+    <li><strong>Identifiers:</strong> the Android Advertising ID, Firebase installation ID, and an anonymous user ID created automatically by Firebase Authentication when you open the App. This anonymous ID is not linked to your real identity and is used only to run online features such as challenges.</li>
     <li><strong>Usage data:</strong> how you interact with the App (for example, sessions, levels played, in-app events).</li>
     <li><strong>Diagnostics:</strong> crash logs and performance data.</li>
     <li><strong>Approximate location:</strong> general region derived from your IP address (used by ad and analytics providers).</li>
@@ -41,6 +48,7 @@
 
   <h2>2. How we use information</h2>
   <ul>
+    <li>To run the "Challenge a Friend" feature: create matches, show your display name and score to your opponent, and determine the winner.</li>
     <li>To show advertisements in the App, which keep the game free.</li>
     <li>To understand how players use the App and improve gameplay.</li>
     <li>To detect, diagnose and fix crashes and bugs.</li>
@@ -50,19 +58,21 @@
   <p>The App uses the following third-party services, each of which has its own privacy policy:</p>
   <ul>
     <li><strong>Google AdMob</strong> (advertising): <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
-    <li><strong>Google Firebase Analytics &amp; Crashlytics</strong>: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+    <li><strong>Google Firebase</strong> (Analytics, Crashlytics, Remote Config, Authentication and Cloud Firestore): <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
     <li><strong>Game engine / libraries used to build the App</strong>, which may collect basic technical data as described in their own policies.</li>
   </ul>
-  <p>These providers may use identifiers such as the Advertising ID to show personalized or non-personalized ads. You can reset your Advertising ID or opt out of personalized ads in your device settings (<strong>Settings → Google → Ads</strong>). Where required by law (for example, in the EEA/UK), you will be asked for consent before personalized ads are shown.</p>
+  <p>These providers may use identifiers such as the Advertising ID to show personalized or non-personalized ads. You can reset your Advertising ID or opt out of personalized ads in your device settings (<strong>Settings → Google → Ads</strong>).</p>
 
   <h2>4. Data sharing</h2>
   <p>We do not sell your personal information. Information is shared only with the third-party service providers listed above, for the purposes described in this policy, or when required by law.</p>
+  <p>When you play "Challenge a Friend", your display name and challenge score are visible to the other player in that match. If you use the share button, the App opens your device's share menu, and the invite or result message is sent through the app you choose.</p>
 
   <h2>5. Data retention and deletion</h2>
-  <p>Data collected by third-party services is retained according to their own retention policies. Since we do not maintain user accounts, we do not hold personal data that is linked to you. If you would like to request deletion of any data associated with your device, contact us at the email below, and we will assist you in contacting the relevant providers. Uninstalling the App stops all further data collection.</p>
+  <p>Your display name and challenge data are stored in Google Cloud Firestore for as long as needed to run the Challenge feature. Data collected by third-party services is retained according to their own retention policies.</p>
+  <p>To request deletion of your display name and challenge data, email us at the address below with your display name and, if possible, a challenge code you played. We will delete the related data within 30 days. Uninstalling the App stops all further data collection; note that the anonymous user ID is reset when the App is reinstalled.</p>
 
   <h2>6. Security</h2>
-  <p>We rely on the security measures of our third-party providers, who transmit data using encryption (HTTPS). No method of transmission over the internet is 100% secure.</p>
+  <p>We rely on the security measures of our third-party providers, who transmit data using encryption (HTTPS). Access to challenge data in Cloud Firestore is restricted by security rules. No method of transmission over the internet is 100% secure.</p>
 
   <h2>7. Children's privacy</h2>
   <p>The App is not directed to children under the age of 13, and we do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will take appropriate steps.</p>
